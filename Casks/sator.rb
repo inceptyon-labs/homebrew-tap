@@ -1,6 +1,6 @@
 cask "sator" do
-  version "0.1.0"
-  sha256 "d64530e783959bcf44c8d10e7cc26cf82c3e73c32700478da3c1ef4f5a0b37cb"
+  version "0.1.1"
+  sha256 "9190b401035c05424d8fbbe8e2f3cce4f9dc57e0c9217332d6c5f3777226a03a"
 
   url "https://github.com/inceptyon-labs/sator/releases/download/v#{version}/Sator-#{version}.dmg"
   name "Sator"
