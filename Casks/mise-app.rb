@@ -5,7 +5,7 @@ cask "mise-app" do
   url "https://github.com/inceptyon-labs/homebrew-tap/releases/download/mise-v#{version}/Mise-#{version}.dmg"
   name "Mise"
   desc "Grocery lists, recipes, and meal planning — everything in its place"
-  homepage "https://apps.apple.com/app/mise-grocery-meal-planner/id6740015498"
+  homepage "https://inceptyon.io/mise"
 
   livecheck do
     url "https://github.com/inceptyon-labs/homebrew-tap/releases?q=mise-v"
