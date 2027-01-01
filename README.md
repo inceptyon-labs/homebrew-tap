@@ -37,7 +37,7 @@ brew install --cask inceptyon-labs/tap/gargantua
 
 A macOS disk-cleanup tool. Reclaims gigabytes of node_modules, Xcode DerivedData, browser caches, dev artifacts, and stale app remnants — with a Trust Layer that protects the things that look like junk but aren't.
 
-[Learn more](https://github.com/inceptyon-labs/gargantua)
+[Learn more](https://gargantua.inceptyon.io/)
 
 ### Mise
 

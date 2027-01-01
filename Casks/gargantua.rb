@@ -5,7 +5,7 @@ cask "gargantua" do
   url "https://github.com/inceptyon-labs/gargantua/releases/download/v#{version}/Gargantua-#{version}.dmg"
   name "Gargantua"
   desc "Disk-cleanup and dev-artifact purge tool"
-  homepage "https://github.com/inceptyon-labs/gargantua"
+  homepage "https://gargantua.inceptyon.io/"
 
   livecheck do
     url :url
