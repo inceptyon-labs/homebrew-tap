@@ -1,6 +1,6 @@
 cask "gargantua" do
-  version "0.5.7"
-  sha256 "83d3f3166f91eee5d71acc1dd168060db34118fbbe5a0e39e60ead6966c1d955"
+  version "0.5.8"
+  sha256 "f0a30805fd14b2b46a3881ec3dcebd0e63c980e0fd5dbc4c7580dfca2c8f7549"
 
   url "https://github.com/inceptyon-labs/gargantua/releases/download/v#{version}/Gargantua-#{version}.dmg"
   name "Gargantua"
